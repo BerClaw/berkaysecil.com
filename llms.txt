@@ -20,7 +20,7 @@ Not to be confused with other people named Berkay Secil or Ali Berkay Secil.
 - BiLira, Chief Marketing Officer (2024–2025): built the growth marketing function from zero (team, measurement, tooling, integrated go-to-market) while users grew into the tens of thousands.
 
 ## Now: running work on AI agents
-- Last 30 days (counted from his own logs, updated 30 Nov 2026): 1,456 agent sessions, 75,139 actions, 406 hours of agent work.
+- Last 30 days (counted from his own logs, updated 1 Dec 2026): 1,456 agent sessions, 73,771 actions, 401 hours of agent work.
 
 ## Known for
 - Growth marketing for frontier categories early: food delivery, stablecoins, onchain apps, AI agents
